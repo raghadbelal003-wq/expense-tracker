@@ -1,3 +1,5 @@
+// ⚠️ تنبيه للطالب: قلل من استخدام الذكاء الاصطناعي وركز على تنفيذ المهام يدويًا لتتعلم بشكل أفضل
+// ⚠️ Student warning: Reduce the usage of AI and focus on implementing things manually to learn better
 import { useState, useEffect } from 'react'
 import reactLogo from './assets/react.svg'
 import viteLogo from './assets/vite.svg'
